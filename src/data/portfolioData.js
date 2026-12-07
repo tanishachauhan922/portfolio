@@ -10,11 +10,10 @@ export const personalInfo = {
   role: "Full-Stack Developer",
   tagline: "Building scalable web applications & solving algorithmic challenges",
   shortBio:
-    "Pre-final-year Computer Science student at G.L. Bajaj Institute of Technology and Management (SGPA: 8.755). Full-Stack Developer with hands-on experience in the MERN stack, REST APIs, and AI integrations. Solved 350+ DSA problems on LeetCode. Currently learning Python for AI & Machine Learning.",
+    "Pre-final-year Computer Science student at G.L. Bajaj Institute of Technology and Management (SGPA: 8.755). Full-Stack Developer with hands-on experience in the MERN stack, REST APIs, and AI integrations. Solved 350+ DSA problems on LeetCode.",
   aboutParagraphs: [
     "Hello! I'm Tanisha Chauhan, a pre-final-year Computer Science undergraduate at G.L. Bajaj Institute of Technology and Management with an expected graduation in 2028 (SGPA: 8.755).",
     "My primary focus lies at the intersection of robust problem-solving and modern web engineering. I have solved 350+ problems on LeetCode with strong fundamentals in Data Structures and Algorithms in C++, while building and deploying full-stack web applications with React.js, Node.js, Express.js, and MongoDB.",
-    "Currently learning Python to build a strong foundation in Artificial Intelligence and Machine Learning. Exploring Python fundamentals, data handling, and essential libraries to develop practical AI/ML skills and intelligent applications.",
   ],
   education: {
     degree: "Bachelor of Technology (B.Tech)",
@@ -26,12 +25,16 @@ export const personalInfo = {
     sgpa: "8.755",
     secondaryEducation: {
       institution: "Priyanka Modern School, Dhampur, Bijnor",
-      board: "Higher Secondary Education (CBSE)",
+      board: "CBSE",
       year: "Completed 2024",
+      results: [
+        { level: "Class XII", percentage: "94.6%" },
+        { level: "Class X", percentage: "95.2%" },
+      ],
     },
     highlights: [
       "Academic excellence in Computer Science & Engineering with an SGPA of 8.755",
-      "Rigorous coursework in Data Structures & Algorithms, OOPs, DBMS, and OS",
+      "Rigorous coursework in Data Structures & Algorithms, OOPs, and Web Technologies",
       "Active participant in algorithmic problem solving and coding competitions",
       "Hands-on project development bridging theoretical CS with modern web stacks"
     ]
@@ -56,7 +59,6 @@ export const personalInfo = {
 export const contactInfo = {
   email: "tanishachauhan922@gmail.com",
   emailPlaceholder: false,
-  phone: "8630194828",
   linkedinUrl: "https://www.linkedin.com/in/tanisha-chauhan-902397331",
   linkedinPlaceholder: false,
   githubUrl: "https://github.com/tanishachauhan922",
@@ -74,7 +76,7 @@ export const skillsData = [
     skills: [
       { name: "C++", note: "Primary language for 350+ LeetCode DSA solutions", level: "Proficient" },
       { name: "JavaScript (ES6+)", note: "Modern web standard, asynchronous programming", level: "Proficient" },
-      { name: "Python", note: "Currently learning for AI/ML foundations", level: "Learning" },
+      { name: "Python", note: "Fundamentals and data handling for AI/ML development", level: "Familiar" },
     ],
   },
   {
@@ -103,6 +105,7 @@ export const skillsData = [
       { name: "Node.js", note: "Runtime environment for scalable server logic", level: "Proficient" },
       { name: "Express.js", note: "REST APIs, middleware, and authentication flows", level: "Proficient" },
       { name: "MongoDB & MongoDB Atlas", note: "NoSQL document storage, schemas, cloud clusters", level: "Proficient" },
+      { name: "SQL & PostgreSQL", note: "Relational database queries and data management", level: "Familiar" },
       { name: "REST APIs & Auth", note: "CRUD operations, JWT authentication flows, status codes", level: "Proficient" },
     ],
   },
@@ -131,10 +134,50 @@ export const skillsData = [
 
 export const projectsData = [
   {
+    id: "applywise",
+    title: "ApplyWise — AI Internship Copilot",
+    badge: "Full-Stack AI Platform",
+    tagline: "AI-powered platform for resume analysis, job matching, and internship interview preparation",
+    date: "Nov 2026",
+    projectType: "Full Stack",
+    description:
+      "ApplyWise is an AI-powered web application designed to help students improve their internship application process. Users can upload and manage resumes, analyze their resumes against specific job descriptions, receive AI-generated compatibility scores, identify missing skills, and generate role-specific interview questions. Built using React.js, Tailwind CSS, Node.js, Express.js, MongoDB, and Google Gemini API, it streamlines resume evaluation and helps candidates prepare more effectively for internship opportunities.",
+    technologies: [
+      "React.js",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB Atlas",
+      "Mongoose",
+      "Google Gemini API",
+      "JWT",
+      "Bcrypt",
+      "Multer",
+      "pdf-parse",
+      "Axios",
+      "Vercel",
+      "Render",
+    ],
+    features: [
+      "Built a full-stack AI-powered internship preparation platform with resume management, job description analysis, and application tracking.",
+      "Implemented secure user authentication using JWT and Bcrypt, along with PDF resume uploads, resume storage, and active resume selection.",
+      "Integrated Google Gemini API to analyze resumes against job descriptions and generate compatibility scores (0–100), skill gap analysis, and improvement suggestions across four evaluation dimensions.",
+      "Developed AI-powered interview preparation functionality to generate role-specific interview questions and manage previously generated preparation sessions.",
+      "Implemented REST APIs using Node.js and Express.js, integrated MongoDB Atlas with Mongoose for data persistence, and used Multer and pdf-parse for resume upload and PDF text extraction.",
+      "Deployed the full-stack application with the frontend on Vercel and backend on Render.",
+    ],
+    liveUrl: "https://apply-wise-ai-internship-copilot.vercel.app/login",
+    githubUrl: "https://github.com/tanishachauhan922/ApplyWise-AI-Internship-Copilot",
+    githubPlaceholder: false,
+    accentColor: "indigo",
+  },
+  {
     id: "ai-ad-generator",
     title: "AI Ad Generator — AI Advertisement Creative Studio",
     badge: "Full-Stack AI Platform",
     tagline: "AI-powered web application for customized advertising creatives",
+    projectType: "Full Stack",
     description:
       "AI Ad Generator is an AI-powered web application that helps users create customized advertising creatives with minimal effort. Users can generate ad content and visuals based on their product, target audience, language, and preferred social media format. Built using React.js, Tailwind CSS, Node.js, Express.js, MongoDB, and Cloudinary, it simplifies the ad creation process and helps users create engaging promotional content.",
     technologies: [
@@ -167,6 +210,7 @@ export const projectsData = [
     title: "Budget Tracker App",
     badge: "Frontend & Analytics",
     tagline: "Responsive expense and budget tracker with dynamic spending insights",
+    projectType: "Frontend",
     description:
       "A responsive expense tracker web application built to record daily expenses using custom categories, visualize spending through interactive charts, set budget limits with alerts, and reliably persist transaction data in browser local storage.",
     technologies: [

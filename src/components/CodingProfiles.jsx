@@ -4,11 +4,11 @@ import { codingProfiles } from '../data/portfolioData';
 
 export default function CodingProfiles() {
   return (
-    <section id="coding-profiles" className="py-20 sm:py-28 bg-white border-b border-neutral-100">
+    <section id="coding-profiles" className="py-16 sm:py-20 bg-white border-b border-neutral-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="max-w-2xl mb-12">
+        <div className="max-w-2xl mb-8">
           <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">
             <span className="w-1.5 h-1.5 rounded-full bg-neutral-900"></span>
             Profiles & Practice
@@ -22,7 +22,7 @@ export default function CodingProfiles() {
         </div>
 
         {/* Profiles Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {codingProfiles.map((profile) => (
             <div
               key={profile.id}

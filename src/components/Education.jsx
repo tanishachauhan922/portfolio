@@ -6,11 +6,11 @@ export default function Education() {
   const { education } = personalInfo;
 
   return (
-    <section id="education" className="py-20 sm:py-28 bg-neutral-50/50 border-b border-neutral-100">
+    <section id="education" className="py-16 sm:py-20 bg-neutral-50/50 border-b border-neutral-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="max-w-2xl mb-12">
+        <div className="max-w-2xl mb-8">
           <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">
             <span className="w-1.5 h-1.5 rounded-full bg-neutral-900"></span>
             Academic Background
@@ -24,9 +24,9 @@ export default function Education() {
         </div>
 
         {/* Education Timeline Card */}
-        <div className="space-y-6">
+        <div className="space-y-4">
           <div className="bg-white border border-neutral-200 rounded-3xl p-6 sm:p-8 shadow-2xs hover:shadow-xs transition-shadow">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
               
               {/* Left: Icon & Institution Badge */}
               <div className="lg:col-span-4 space-y-4">
@@ -68,7 +68,7 @@ export default function Education() {
                     {education.degree} — {education.branch}
                   </h4>
                   <p className="text-sm text-neutral-600 mt-2 leading-relaxed">
-                    Building deep competencies in algorithmic problem solving, core computer science systems, database management, and distributed web development principles.
+                    Building deep competencies in algorithmic problem solving, software development, and modern web application engineering.
                   </p>
                 </div>
 
@@ -96,9 +96,6 @@ export default function Education() {
                     {[
                       'Data Structures & Algorithms',
                       'Object-Oriented Programming (C++)',
-                      'Database Management Systems (DBMS)',
-                      'Operating Systems',
-                      'Computer Networks',
                       'Web Technologies',
                     ].map((subject) => (
                       <span
@@ -132,9 +129,19 @@ export default function Education() {
                   </p>
                 </div>
               </div>
-              <span className="inline-flex self-start sm:self-auto text-xs font-medium text-neutral-700 px-3 py-1 bg-neutral-100 rounded-lg border border-neutral-200">
-                {education.secondaryEducation.year}
-              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                {education.secondaryEducation.results.map((result) => (
+                  <span
+                    key={result.level}
+                    className="inline-flex self-start sm:self-auto text-xs font-medium text-neutral-700 px-3 py-1 bg-neutral-100 rounded-lg border border-neutral-200"
+                  >
+                    {result.level}: {result.percentage}
+                  </span>
+                ))}
+                <span className="inline-flex self-start sm:self-auto text-xs font-medium text-neutral-700 px-3 py-1 bg-neutral-100 rounded-lg border border-neutral-200">
+                  {education.secondaryEducation.year}
+                </span>
+              </div>
             </div>
           )}
         </div>

@@ -5,7 +5,7 @@ export default function ProjectCard({ project }) {
   const [showRepoNotice, setShowRepoNotice] = useState(false);
 
   return (
-    <article className="bg-white border border-neutral-200 rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:border-neutral-300 hover:shadow-lg hover:shadow-neutral-100/80 group">
+    <article className="h-full bg-white border border-neutral-200 rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 hover:border-neutral-300 hover:shadow-lg hover:shadow-neutral-100/80 group">
       <div>
         {/* Top Badges & Title */}
         <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
@@ -14,7 +14,7 @@ export default function ProjectCard({ project }) {
             {project.badge}
           </span>
           <span className="text-xs font-medium text-neutral-500 font-mono">
-            {project.id === 'ai-ad-generator' ? 'Full Stack' : 'Frontend'}
+            {[project.projectType, project.date].filter(Boolean).join(' · ')}
           </span>
         </div>
 
@@ -27,12 +27,12 @@ export default function ProjectCard({ project }) {
         </p>
 
         {/* Description */}
-        <p className="text-sm text-neutral-600 leading-relaxed mb-6">
+        <p className="text-sm text-neutral-600 leading-relaxed mb-5">
           {project.description}
         </p>
 
         {/* Tech Stack Pills */}
-        <div className="mb-6">
+        <div className="mb-5">
           <h4 className="text-xs font-bold text-neutral-500 uppercase tracking-wider mb-2.5">
             Technologies Used
           </h4>
@@ -49,11 +49,11 @@ export default function ProjectCard({ project }) {
         </div>
 
         {/* Key Features List */}
-        <div className="mb-6 pt-5 border-t border-neutral-100">
+        <div className="mb-5 pt-4 border-t border-neutral-100">
           <h4 className="text-xs font-bold text-neutral-500 uppercase tracking-wider mb-3">
             Key Implemented Features
           </h4>
-          <ul className="space-y-2.5">
+          <ul className="space-y-2">
             {project.features.map((feature, idx) => (
               <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-neutral-700">
                 <CheckCircle className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -65,7 +65,7 @@ export default function ProjectCard({ project }) {
       </div>
 
       {/* Action Buttons & Links */}
-      <div className="pt-6 border-t border-neutral-100">
+      <div className="pt-5 border-t border-neutral-100">
         <div className="flex flex-wrap items-center gap-3">
           {/* Live Demo Button */}
           <a

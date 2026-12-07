@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Linkedin, Copy, Check, Send, ExternalLink, MapPin, Phone, Sparkles } from 'lucide-react';
+import { Mail, Linkedin, Copy, Check, Send, ExternalLink, MapPin, Sparkles } from 'lucide-react';
 import { personalInfo, contactInfo } from '../data/portfolioData';
 
 export default function Contact() {
@@ -29,11 +29,11 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-20 sm:py-28 bg-neutral-50/50 border-b border-neutral-100">
+    <section id="contact" className="py-16 sm:py-20 bg-neutral-50/50 border-b border-neutral-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="max-w-2xl mb-12">
+        <div className="max-w-2xl mb-8">
           <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">
             <span className="w-1.5 h-1.5 rounded-full bg-neutral-900"></span>
             Get In Touch
@@ -47,10 +47,10 @@ export default function Contact() {
         </div>
 
         {/* Contact Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Direct Channels Column */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 space-y-4">
             
             {/* Email Card */}
             <div className="bg-white border border-neutral-200 rounded-3xl p-6 shadow-2xs hover:shadow-xs transition-shadow">
@@ -124,21 +124,9 @@ export default function Contact() {
               </a>
             </div>
 
-            {/* Phone & Location Metadata Card */}
+            {/* Location Metadata Card */}
             <div className="bg-white border border-neutral-200 rounded-3xl p-5 shadow-2xs space-y-3 text-xs">
               <div className="flex items-center gap-3">
-                <div className="p-2 rounded-lg bg-neutral-100 text-neutral-700">
-                  <Phone className="w-4 h-4" />
-                </div>
-                <div>
-                  <p className="text-[11px] font-medium text-neutral-500 uppercase tracking-wider">Phone</p>
-                  <a href={`tel:${contactInfo.phone}`} className="font-semibold text-neutral-900 hover:underline">
-                    +91 {contactInfo.phone}
-                  </a>
-                </div>
-              </div>
-
-              <div className="pt-2 border-t border-neutral-100 flex items-center gap-3">
                 <div className="p-2 rounded-lg bg-neutral-100 text-neutral-700">
                   <MapPin className="w-4 h-4" />
                 </div>

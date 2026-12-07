@@ -1,10 +1,10 @@
 import React from 'react';
-import { ArrowDown, FileDown, Mail, ExternalLink, Code2, Sparkles, GraduationCap, Terminal } from 'lucide-react';
-import { personalInfo, contactInfo } from '../data/portfolioData';
+import { ArrowDown, FileDown, Mail, ExternalLink, Code2, GraduationCap, Terminal } from 'lucide-react';
+import { personalInfo, contactInfo, projectsData } from '../data/portfolioData';
 
 export default function Hero() {
   return (
-    <section className="relative pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden border-b border-neutral-100 bg-gradient-to-b from-neutral-50/50 to-white">
+    <section className="relative pt-24 pb-16 sm:pt-28 sm:pb-20 overflow-hidden border-b border-neutral-100 bg-gradient-to-b from-neutral-50/50 to-white">
       {/* Subtle decorative grid background */}
       <div 
         className="absolute inset-0 bg-[linear-gradient(to_right,#f0f0f0_1px,transparent_1px),linear-gradient(to_bottom,#f0f0f0_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)] opacity-60 pointer-events-none"
@@ -12,7 +12,7 @@ export default function Hero() {
       />
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           
           {/* Left Column: Bio & Core Actions */}
           <div className="lg:col-span-7 flex flex-col space-y-6 text-left">
@@ -37,7 +37,7 @@ export default function Hero() {
 
             {/* Introduction */}
             <p className="text-base sm:text-lg text-neutral-600 leading-relaxed max-w-2xl font-normal">
-              Pre-final-year Computer Science undergraduate at <strong className="text-neutral-900 font-semibold">G.L. Bajaj Institute of Technology and Management</strong> (Expected 2028, SGPA: 8.755). Passionate about Data Structures and Algorithms with <strong className="text-neutral-900 font-semibold">350+ LeetCode problems solved</strong> and building practical full-stack web applications. Currently learning Python for AI & Machine Learning.
+              Pre-final-year Computer Science undergraduate at <strong className="text-neutral-900 font-semibold">G.L. Bajaj Institute of Technology and Management</strong> (Expected 2028, SGPA: 8.755). Passionate about Data Structures and Algorithms with <strong className="text-neutral-900 font-semibold">350+ LeetCode problems solved</strong> and building practical full-stack web applications.
             </p>
 
             {/* Quick badges */}
@@ -47,9 +47,6 @@ export default function Hero() {
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-neutral-100 text-neutral-700 border border-neutral-200/70">
                 <Terminal className="w-3.5 h-3.5 text-neutral-600" /> React & Node.js
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg text-xs font-medium bg-neutral-100 text-neutral-700 border border-neutral-200/70">
-                <Sparkles className="w-3.5 h-3.5 text-neutral-600" /> Python for AI & ML
               </span>
             </div>
 
@@ -138,12 +135,6 @@ export default function Hero() {
                     </span>
                   </div>
                   <div className="flex justify-between items-start py-1 border-t border-neutral-100">
-                    <span className="text-neutral-500 text-xs font-medium uppercase tracking-wider">Next Focus</span>
-                    <span className="text-neutral-900 font-medium text-right text-xs">
-                      Python for AI & Machine Learning
-                    </span>
-                  </div>
-                  <div className="flex justify-between items-start py-1 border-t border-neutral-100">
                     <span className="text-neutral-500 text-xs font-medium uppercase tracking-wider">Location</span>
                     <span className="text-neutral-900 font-medium text-right text-xs">
                       {contactInfo.location}
@@ -157,7 +148,7 @@ export default function Hero() {
                     href="#projects"
                     className="text-xs font-semibold text-neutral-900 hover:text-neutral-600 inline-flex items-center gap-1 transition-colors"
                   >
-                    <span>Browse 2 Featured Projects</span>
+                    <span>Browse {projectsData.length} Featured Projects</span>
                     <span>→</span>
                   </a>
                   <a

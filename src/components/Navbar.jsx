@@ -42,10 +42,10 @@ export default function Navbar() {
               TC
             </div>
             <div className="flex flex-col">
-              <span className="font-semibold text-neutral-900 tracking-tight text-base sm:text-lg leading-tight group-hover:text-neutral-700 transition-colors">
+              <span               className="whitespace-nowrap font-semibold text-neutral-900 tracking-tight text-base sm:text-lg leading-tight group-hover:text-neutral-700 transition-colors">
                 {personalInfo.name}
               </span>
-              <span className="text-[11px] font-medium text-neutral-500 hidden sm:inline-flex items-center gap-1.5">
+              <span               className="text-[11px] font-medium text-neutral-500 hidden lg:inline-flex items-center gap-1.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
                 {personalInfo.role}
               </span>
@@ -53,12 +53,12 @@ export default function Navbar() {
           </a>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-1 lg:gap-2">
+          <nav className="hidden md:flex items-center gap-1">
             {navLinks.map((link) => (
               <a
                 key={link.name}
                 href={link.href}
-                className="px-3 py-1.5 text-sm font-medium text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100/70 rounded-lg transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-neutral-900"
+                className="whitespace-nowrap px-2 py-1.5 text-sm font-medium text-neutral-600 hover:text-neutral-950 hover:bg-neutral-100/70 rounded-lg transition-colors focus:outline-hidden focus-visible:ring-2 focus-visible:ring-neutral-900"
               >
                 {link.name}
               </a>

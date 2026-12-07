@@ -1,10 +1,10 @@
 import React from 'react';
-import { BookOpen, Code2, Compass, Laptop, Sparkles, UserCheck, Trophy, Palette } from 'lucide-react';
+import { BookOpen, Code2, Compass, Laptop, UserCheck, Trophy, Palette } from 'lucide-react';
 import { personalInfo } from '../data/portfolioData';
 
 export default function About() {
   return (
-    <section id="about" className="py-20 sm:py-28 bg-white border-b border-neutral-100">
+    <section id="about" className="py-16 sm:py-20 bg-white border-b border-neutral-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -22,10 +22,10 @@ export default function About() {
         </div>
 
         {/* Content Grid */}
-        <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div className="mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           
           {/* Main Narrative Column */}
-          <div className="lg:col-span-7 space-y-5 text-neutral-700 leading-relaxed text-base">
+          <div className="lg:col-span-7 space-y-4 text-neutral-700 leading-relaxed text-base">
             <p>
               I am a pre-final-year Computer Science undergraduate at{' '}
               <strong className="text-neutral-950 font-semibold">
@@ -39,12 +39,8 @@ export default function About() {
             <p>
               On the development front, I build and deploy full-stack web applications using the <strong className="text-neutral-900 font-semibold">MERN stack (React.js, Node.js, Express.js, MongoDB)</strong> and <strong className="text-neutral-900 font-semibold">Tailwind CSS</strong>, with experience in REST APIs, authentication flows, and AI-powered feature integrations.
             </p>
-            <p className="p-4 rounded-xl bg-neutral-50 border border-neutral-200/80 text-neutral-900 font-normal">
-              Currently learning Python to build a strong foundation in Artificial Intelligence and Machine Learning. Exploring Python fundamentals, data handling, and essential libraries to develop practical AI/ML skills and intelligent applications.
-            </p>
-
             {/* Quick Principles */}
-            <div className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="pt-1 grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="p-4 rounded-xl border border-neutral-200/80 bg-neutral-50/60">
                 <div className="flex items-center gap-2 text-neutral-900 font-semibold text-sm mb-1">
                   <Code2 className="w-4 h-4 text-neutral-700" />
@@ -96,7 +92,7 @@ export default function About() {
           </div>
 
           {/* Quick Facts Sidebar Column */}
-          <div className="lg:col-span-5 space-y-6">
+          <div className="lg:col-span-5 space-y-4">
             <div className="p-6 rounded-2xl border border-neutral-200 bg-neutral-50/40">
               <h3 className="text-sm font-bold text-neutral-900 uppercase tracking-wider mb-4 flex items-center gap-2">
                 <UserCheck className="w-4 h-4 text-neutral-700" />
@@ -135,13 +131,6 @@ export default function About() {
                   </dd>
                 </div>
 
-                <div className="pt-3 border-t border-neutral-200/70">
-                  <dt className="text-xs text-neutral-500 font-medium uppercase tracking-wider">Current Focus</dt>
-                  <dd className="inline-flex items-center gap-1.5 font-medium text-neutral-800 mt-0.5 text-xs">
-                    <Sparkles className="w-3.5 h-3.5 text-neutral-600" />
-                    Python for AI/ML & Full-Stack Development
-                  </dd>
-                </div>
               </dl>
             </div>
           </div>

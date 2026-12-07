@@ -39,7 +39,7 @@ export default function Skills() {
   };
 
   return (
-    <section id="skills" className="py-20 sm:py-28 bg-neutral-50/50 border-b border-neutral-100">
+    <section id="skills" className="py-16 sm:py-20 bg-neutral-50/50 border-b border-neutral-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -65,7 +65,7 @@ export default function Skills() {
         </div>
 
         {/* Category Filter Tabs */}
-        <div className="mt-8 flex flex-wrap gap-2 pb-2">
+        <div className="mt-6 flex flex-wrap gap-2 pb-2">
           {categories.map((category) => (
             <button
               key={category}
@@ -83,7 +83,7 @@ export default function Skills() {
         </div>
 
         {/* Skills Cards Grid */}
-        <div className="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredData.map((group) => (
             <div
               key={group.category}
@@ -119,9 +119,7 @@ export default function Skills() {
                         </span>
                         <span
                           className={`text-[10px] font-semibold px-2 py-0.5 rounded-full border ${
-                            skill.level === 'Learning'
-                              ? 'bg-amber-50 text-amber-700 border-amber-200'
-                              : skill.level === 'Core Focus'
+                            skill.level === 'Core Focus'
                               ? 'bg-neutral-900 text-white border-neutral-900'
                               : 'bg-neutral-100 text-neutral-700 border-neutral-200'
                           }`}
